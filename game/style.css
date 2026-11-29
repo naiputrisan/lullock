@@ -1,0 +1,45 @@
+/* Lullock — calm, dark, warm. The canvas carries the scene; this is only chrome. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0b0918;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+#hint {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  text-align: center;
+  color: rgba(235, 225, 200, 0.55);
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+}
+#sound {
+  position: fixed;
+  top: 16px;
+  right: 18px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(235, 225, 200, 0.35);
+  background: rgba(20, 16, 40, 0.45);
+  color: rgba(235, 225, 200, 0.8);
+  font-size: 19px;
+  line-height: 1;
+  cursor: pointer;
+}
+#sound.off {
+  opacity: 0.45;
+}
